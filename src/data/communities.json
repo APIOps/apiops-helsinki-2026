@@ -41,8 +41,8 @@
   {
     "slug": "poland",
     "name": "Poland",
-    "intro": "API Meetup Polska with APIOps starts in Poznań on November 26, 2026, with Polish-language talks on API and AI governance and resilient hybrid platforms. The group plans to meet every two to three months in different Polish cities.",
-    "cities": ["Poznań"],
+    "intro": "API Meetup Polska with APIOps brings API practitioners together across Poland. Following the first meetup in Poznań, the next event takes place in Warsaw on January 21, 2027, with Polish-language talks on API authorization for humans and AI agents, and MCP. The group plans to meet every two to three months in different Polish cities.",
+    "cities": ["Poznań", "Warsaw"],
     "organizers": [
       { "name": "Andrzej Jarzyna", "url": "https://www.linkedin.com/in/andrzej-jarzyna/" }
     ],
